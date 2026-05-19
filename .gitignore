@@ -1,0 +1,14 @@
+# claspの認証トークン（個人のホームディレクトリに保存されるため通常不要だが念のため）
+.clasprc.json
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディタ設定
+.vscode/
+.idea/
+
+# node_modules（claspをローカルインストールした場合）
+node_modules/
