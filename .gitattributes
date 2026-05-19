@@ -1,0 +1,2 @@
+# テキストファイルは LF に統一（Windows環境での CRLF 警告を抑制）
+* text=auto eol=lf
